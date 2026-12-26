@@ -1,0 +1,12 @@
+[versions]
+morphe-patcher = "2.0.1"
+#noinspection GradleDependency
+smali = "4220ae75f7"
+gson = "2.14.0"
+morphe-patches-library = "2.0.0"
+annotation = "1.10.0"
+
+[libraries]
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+morphe-extensions-library = { module = "app.morphe:morphe-extensions-library", version.ref = "morphe-patches-library" }
+annotation = { module = "androidx.annotation:annotation", version.ref = "annotation" }
